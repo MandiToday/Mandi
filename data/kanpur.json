@@ -1,0 +1,66 @@
+{
+  "wheat": {
+    "name": "गेहूं",
+    "today": 2180,
+    "yesterday": 2150,
+    "min": 2100,
+    "max": 2250,
+    "updated": "2026-01-12T09:00"
+  },
+  "rice": {
+    "name": "धान",
+    "today": 2020,
+    "yesterday": 2020,
+    "min": 1950,
+    "max": 2100,
+    "updated": "2026-01-12T09:00"
+  },
+  "potato": {
+    "name": "आलू",
+    "today": 1050,
+    "yesterday": 1100,
+    "min": 900,
+    "max": 1200,
+    "updated": "2026-01-12T09:00"
+  },
+  "onion": {
+    "name": "प्याज",
+    "today": 1350,
+    "yesterday": 1300,
+    "min": 1200,
+    "max": 1500,
+    "updated": "2026-01-12T09:00"
+  },
+  "mustard": {
+    "name": "सरसों",
+    "today": 5000,
+    "yesterday": 5050,
+    "min": 4800,
+    "max": 5200,
+    "updated": "2026-01-12T09:00"
+  },
+  "tomato": {
+    "name": "टमाटर",
+    "today": 750,
+    "yesterday": 750,
+    "min": 600,
+    "max": 900,
+    "updated": "2026-01-12T09:00"
+  },
+  "chawal": {
+    "name": "चावल",
+    "today": 3200,
+    "yesterday": 3150,
+    "min": 3000,
+    "max": 3400,
+    "updated": "2026-01-12T09:00"
+  },
+  "dal": {
+    "name": "दाल",
+    "today": 5400,
+    "yesterday": 5300,
+    "min": 5100,
+    "max": 5600,
+    "updated": "2026-01-12T09:00"
+  }
+}
